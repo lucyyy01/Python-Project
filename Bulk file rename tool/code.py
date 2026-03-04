@@ -1,4 +1,4 @@
-#bulk file rename tool
+#bulk file rename tool.
 import os
 
 def bulk_rename(folder_path, prefix):
